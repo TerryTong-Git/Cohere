@@ -1,0 +1,49 @@
+# Environments & secrets
+.env
+*.env.local
+
+# Python caches & build artefacts
+**/__pycache__/**
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# Data & results
+/data/
+**/results/**
+
+# Temporary files
+/**/tmp/
+*_temp.py
+.nfs*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# OAuth/secrets files
+gcp-oauth.keys.json
+*.keys.json
+
+# UV
+.python-version

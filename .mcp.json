@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "ccg-bot": {
+      "command": "/opt/homebrew/bin/npx",
+      "args": ["-y", "@modelcontextprotocol/server-slack"],
+      "env": {
+        "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}"
+      }
+    },
+    "gdrive": {
+      "command": "/opt/homebrew/bin/npx",
+      "args": ["-y", "@piotr-agier/google-drive-mcp"],
+      "env": {
+        "GOOGLE_DRIVE_OAUTH_CREDENTIALS": "/Users/terrytong/Documents/CCG/Cohere/gcp-oauth.keys.json"
+      }
+    },
+    "todoist": {
+      "command": "/opt/homebrew/bin/npx",
+      "args": ["-y", "@abhiz123/todoist-mcp-server"],
+      "env": {
+        "TODOIST_API_TOKEN": "${TODOIST_API_TOKEN}"
+      }
+    }
+  }
+}
